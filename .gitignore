@@ -1,0 +1,11 @@
+# Public files only. Check this list before adding a new source or documentation file.
+# Keep local checkouts, reports, credentials and tool settings out of ordinary commits.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/SECURITY.md
+!/Open SkillCheck.cmd
+!/SkillCheck.pyw
+!/verify_external_skills.py
+!/test_verify_external_skills.py
